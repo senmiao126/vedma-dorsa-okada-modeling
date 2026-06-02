@@ -1,0 +1,186 @@
+========================================
+T10 TAPER DIAGNOSTICS — 2026-05-28 17:34:39
+========================================
+
+--- 1. Observed Profile Diagnostics ---
+Observed morphological diagnostics:
+  R_g_obs    = 1.8108  (forelimb/backlimb slope asymmetry)
+  FWHM_obs   = 20.71 km
+  Y_peak_obs = 5.85 km (peak offset from fault trace)
+  g_fore_obs = 0.078260
+  g_back_obs = 0.043219
+  S_obs      = 18.78 km² (reserved for Step 2 D-inference)
+  Profile span: [-28.4, 28.4] km, length=56.7 km
+
+--- 2. Elliptical Taper Model Sweep ---
+Elliptical taper weights (N=5):
+  Patch 1: t=0.6000 (center at 0.10 of fault width)
+  Patch 2: t=0.9165 (center at 0.30 of fault width)
+  Patch 3: t=1.0000 (center at 0.50 of fault width)
+  Patch 4: t=0.9165 (center at 0.70 of fault width)
+  Patch 5: t=0.6000 (center at 0.90 of fault width)
+
+Grid: theta=[8.0:0.5:52.0] deg (89 vals)
+      z_center=[8:0.5:55] km (95 vals)
+      D_max=1.0 km (normalization, all diagnostics D-independent)
+      Model: 5-patch elliptical taper (crack-tip → 0 at both ends)
+      Total: 8455 models × 5 Okada calls = 42275 DC3D calls
+      Est. ~254 s (4 min) for full sweep
+
+[INFO] No cache found, running full taper sweep...
+
+Running 8455 taper models (42275 Okada calls)...
+  theta=8.5° done (2/89, 6s elapsed, ~273s remaining)
+  theta=9.5° done (4/89, 12s elapsed, ~246s remaining)
+  theta=10.5° done (6/89, 17s elapsed, ~233s remaining)
+  theta=11.5° done (8/89, 22s elapsed, ~223s remaining)
+  theta=12.5° done (10/89, 27s elapsed, ~216s remaining)
+  theta=13.5° done (12/89, 33s elapsed, ~209s remaining)
+  theta=14.5° done (14/89, 38s elapsed, ~203s remaining)
+  theta=15.5° done (16/89, 43s elapsed, ~197s remaining)
+  theta=16.5° done (18/89, 48s elapsed, ~191s remaining)
+  theta=17.5° done (20/89, 54s elapsed, ~185s remaining)
+  theta=18.5° done (22/89, 59s elapsed, ~180s remaining)
+  theta=19.5° done (24/89, 64s elapsed, ~174s remaining)
+  theta=20.5° done (26/89, 70s elapsed, ~169s remaining)
+  theta=21.5° done (28/89, 75s elapsed, ~163s remaining)
+  theta=22.5° done (30/89, 80s elapsed, ~157s remaining)
+  theta=23.5° done (32/89, 85s elapsed, ~152s remaining)
+  theta=24.5° done (34/89, 91s elapsed, ~147s remaining)
+  theta=25.5° done (36/89, 96s elapsed, ~141s remaining)
+  theta=26.5° done (38/89, 101s elapsed, ~136s remaining)
+  theta=27.5° done (40/89, 106s elapsed, ~130s remaining)
+  theta=28.5° done (42/89, 112s elapsed, ~125s remaining)
+  theta=29.5° done (44/89, 117s elapsed, ~120s remaining)
+  theta=30.5° done (46/89, 122s elapsed, ~114s remaining)
+  theta=31.5° done (48/89, 128s elapsed, ~109s remaining)
+  theta=32.5° done (50/89, 133s elapsed, ~104s remaining)
+  theta=33.5° done (52/89, 139s elapsed, ~99s remaining)
+  theta=34.5° done (54/89, 145s elapsed, ~94s remaining)
+  theta=35.5° done (56/89, 151s elapsed, ~89s remaining)
+  theta=36.5° done (58/89, 157s elapsed, ~84s remaining)
+  theta=37.5° done (60/89, 163s elapsed, ~79s remaining)
+  theta=38.5° done (62/89, 169s elapsed, ~74s remaining)
+  theta=39.5° done (64/89, 175s elapsed, ~68s remaining)
+  theta=40.5° done (66/89, 181s elapsed, ~63s remaining)
+  theta=41.5° done (68/89, 187s elapsed, ~58s remaining)
+  theta=42.5° done (70/89, 193s elapsed, ~52s remaining)
+  theta=43.5° done (72/89, 199s elapsed, ~47s remaining)
+  theta=44.5° done (74/89, 205s elapsed, ~42s remaining)
+  theta=45.5° done (76/89, 211s elapsed, ~36s remaining)
+  theta=46.5° done (78/89, 217s elapsed, ~31s remaining)
+  theta=47.5° done (80/89, 223s elapsed, ~25s remaining)
+  theta=48.5° done (82/89, 229s elapsed, ~20s remaining)
+  theta=49.5° done (84/89, 235s elapsed, ~14s remaining)
+  theta=50.5° done (86/89, 241s elapsed, ~8s remaining)
+  theta=51.5° done (88/89, 247s elapsed, ~3s remaining)
+  theta=52.0° done (89/89, 250s elapsed, ~0s remaining)
+Sweep complete: 8455 models (×5 patches = 42275 Okada calls) in 250.0 s (4.2 min).
+Avg: 29.6 ms/taper-model
+Exporting T10_taper_diagnostics.csv...
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T10_taper_diagnostics.csv (8455 rows)
+
+--- 3. Data Quality ---
+Valid models: 8455 / 8455 (0.0% NaN)
+
+Diagnostic ranges (taper model):
+  S/D_max:   [4.96, 27.71] km
+  Uz_max/D:  [0.0926, 1.3391]
+  g_fore/D:  [0.0026, 0.4470]
+  g_back/D:  [0.0021, 0.2131]
+  R_g:       [1.00, 3.11]
+  FWHM:      [4.4, 62.2] km
+  Y_peak:    [-4.5, 25.5] km
+
+--- 4. Morphology-Constrained (θ, z) Determination ---
+Constraints: R_g, FWHM, Y_peak (ALL D-independent, no D_lit needed)
+
+Single-constraint matches:
+  R_g   (±10%): 1413 models (16.7%)
+  FWHM  (±10%): 685 models (8.1%)
+  Y_peak(±15%): 949 models (11.2%)
+
+  ALL THREE MORPHOLOGY: 63 models (0.7%)
+
+--- 5. Best-Fit Determination ---
+Best morphology-fit model (min joint cost=0.0052):
+  θ        = 23.5°
+  z_center = 21.0 km
+  z_bottom = 28.5 km
+  R_g      = 1.869  (obs=1.811, Δ=3.2%)
+  FWHM     = 21.2 km (obs=20.7 km, Δ=2.3%)
+  Y_peak   = 5.5 km (obs=5.9 km, Δ=-6.0%)
+
+Tolerance check at best-fit:
+  R_g:   PASS (Δ=3.2% vs tol=10%)
+  FWHM:  PASS (Δ=2.3% vs tol=10%)
+  Y_peak: PASS (Δ=6.0% vs tol=15%)
+
+--- 6. D Inference from Excess Area S (Step 2) ---
+At best-fit (θ=23.5°, z_bottom=28.5 km):
+  S_model(D=1) = 10.53 km²
+  S_obs         = 18.78 km²
+  D_inferred    = 1.784 km  (MAXIMUM slip at fault center)
+  D_lit         = 1.5 km (literature value, for comparison)
+  D_inferred / D_lit = 1.19
+  D_avg         = 1.439 km (mean slip across fault, taper factor=0.807)
+
+D_max range across all 63 morphology-compatible models:
+  [1.609, 2.001] km, median=1.756 km
+
+--- 7. Comparison: T10 Taper vs T09 Uniform ---
+Taper effect on diagnostics (taper - uniform):
+  Δ(S/D):   [-21.11, 20.11] km, mean=-0.814 km
+  ΔR_g:     [-15.455, 2.004],    mean=-0.0924
+  ΔFWHM:    [-72.4, 50.3] km,  mean=-4.7 km
+
+T09 (uniform) best compromise:
+  θ=15.0°, z_bottom=15.5 km
+  S/D=16.52, R_g=1.61, FWHM=21.8
+
+T10 (taper) best morphology-fit:
+  θ=23.5°, z_bottom=28.5 km
+  S/D=10.53, R_g=1.87, FWHM=21.2, Y_peak=5.5
+  D_inferred=1.784 km
+
+--- 8. Sensitivity Analysis ---
+θ/z sensitivity ratio (taper model):
+  S/D       : θ/z=16.67 [θ-dominant]
+  Uz_max/D  : θ/z=0.58 [coupled]
+  g_fore/D  : θ/z=0.23 [z-dominant]
+  g_back/D  : θ/z=0.10 [z-dominant]
+  R_g       : θ/z=2.49 [θ-dominant]
+  FWHM      : θ/z=0.12 [z-dominant]
+  Y_peak    : θ/z=2.08 [θ-dominant]
+
+--- 9. Creating Figures ---
+Figure 1: R_g asymmetry ratio (taper)...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_Rg_contour.png
+Figure 2: FWHM contour (taper)...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_FWHM_contour.png
+Figure 3: Y_peak contour (taper)...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_Ypeak_contour.png
+Figure 4: Morphology-only three-constraint intersection (KEY FIGURE)...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_three_constraint_intersection.png
+Figure 5: Best-fit taper model profile vs observed...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_bestfit_profile.png
+Figure 6: Taper vs Uniform comparison...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_taper_vs_uniform.png
+Figure 7: Diagnostic sensitivity curves...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T10_diagnostic_sensitivity.png
+
+========================================
+T10 ACCEPTANCE CHECKLIST
+========================================
+[PASS] Elliptical taper model: 5 patches, weights=[0.600 0.917 1.000 0.917 0.600 ]
+[PASS] Valid model fraction: 0.0% NaN
+[PASS] 7 D-independent diagnostics extracted per model
+[PASS] Morphology-only constraints: R_g + FWHM + Y_peak (no D assumption)
+[INFO] Step 1: (θ,z) from morphology cost minimization
+[PASS] Step 2: D_max = S_obs / S_model(θ,z) = 1.784 km
+[PASS] T09 uniform-slip comparison available
+[PASS] Morphology constraints intersect: 63 taper models match all 3
+
+--- Summary ---
+T10 taper model: θ=23.5°, z_bottom=28.5 km, D_max=1.784 km
+Constraints used: R_g=1.81, FWHM=20.7, Y_peak=5.9 (NO D_lit assumed)

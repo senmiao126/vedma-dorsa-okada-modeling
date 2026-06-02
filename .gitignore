@@ -1,0 +1,90 @@
+# ============================================================
+# .gitignore for Vedma Dorsa Okada Modeling project
+# ============================================================
+
+# --- Large data files (>10 MB) ---
+Venus_Global_Map.mat
+full_map/
+temp_processed/
+*.tif
+*.tiff
+
+# --- Radar / GTDR imagery data ---
+c3_data/
+GTDR/
+stereo high/
+
+# --- Coulomb 3.4 zip archive ---
+/coulomb3402.zip
+
+# --- Coulomb 3.4 bundled data and non-essential directories ---
+coulomb3402/DATABASE/
+coulomb3402/plug_ins/
+coulomb3402/preferences/
+coulomb3402/active_fault_data/
+coulomb3402/coastline_data/
+coulomb3402/earthquake_data/
+coulomb3402/miscellaneous_data/
+coulomb3402/resources/
+coulomb3402/slides/
+coulomb3402/license/
+coulomb3402/utm/
+coulomb3402/gmt_files/
+coulomb3402/gps_data/
+coulomb3402/input_file/
+coulomb3402/input_files/
+coulomb3402/.gmt*
+coulomb3402/*.zip
+coulomb3402/~$*
+
+# --- Empty / temporary text files ---
+eg_*.txt
+egaapg_*.txt
+page_*.txt
+paper_*.txt
+moruzzi_search.txt
+*.tmp
+
+# --- Venus image tiles ---
+f30s104/
+f30s98/
+fmdir_*/
+f10s078/
+fs60w120/
+
+# --- Node modules and temp directories ---
+node_modules/
+temp_weixin/
+temp_twcc2/
+
+# --- MATLAB autosave and temp files ---
+*.asv
+*.m~
+*.swp
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# --- R/rstudio files ---
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# --- Claude assistant config ---
+.claude/
+
+# --- IDE files ---
+.vscode/
+.idea/
+
+# --- GIF animations (large, keep static figures) ---
+*.gif

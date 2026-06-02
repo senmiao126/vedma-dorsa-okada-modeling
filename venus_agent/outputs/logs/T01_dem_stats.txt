@@ -1,0 +1,31 @@
+T01 Fusion.mat QA
+Timestamp: 2026-05-22 11:26:41
+Source: C:\venus\full_map\Vedma_Site1_Fusion.mat
+Elevation product for forward modeling: Z_fused (NOT GTDR alone)
+
+=== Grid summary ===
+SAR size: [1549 x 1306], lon [158.750, 159.850], lat [28.150, 29.250]
+DEM Z_fused size: [194 x 193], lon [158.755, 159.846], lat [28.154, 29.250]
+DEM valid pixels: 37442 / 37442 (100.0%)
+Site center (Moruzzi): 28.7 N, 159.3 E
+Grid center: 28.702 N, 159.300 E
+
+=== Z_fused elevation (m) ===
+min=-940.33, max=95.26, mean=-576.54, std=217.62
+p02=-895.16, p50=-589.86, p98=-155.07
+
+=== Detrended relief (plane removed) ===
+max_above_plane_km=0.681
+min_below_plane_km=-0.438
+peak_to_trough_km=1.119
+
+=== Baseline kinematic CSV (reference) ===
+max_relief_km=0.8149 (profile-based, T02 method)
+S_mean_km2=21.2062
+
+=== T01 acceptance ===
+[CHECK] N-S ridge band visible in SAR: MANUAL — inspect T01_site1_sar_dem_qa.png for N-S/NNE ridge band
+[PASS] Detrended peak relief 0.5-1.0 km (approx=0.681 km)
+[PASS] Using Z_fused for elevation (Stereo primary + GTDR gap-fill)
+
+Next: T02 Venus_Kinematic_Analysis (interactive ginput/drawpolygon)

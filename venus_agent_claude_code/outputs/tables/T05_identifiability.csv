@@ -1,0 +1,19 @@
+parameter,value,description
+S_obs_km2,18.7789,Observed excess area
+S_over_D_lit_obs_km,12.5192666666667,Observed S/D_lit (D_lit=1.5 km)
+rms_threshold_top10pct_km,0.124648073315621,RMS threshold for top 10% solutions
+n_models_top10pct,26,Number of models in top 10%
+theta_range_top10pct_deg,"[30,35]",Theta range in top 10%
+z_range_top10pct_km,"[15,40]",z range in top 10%
+z_span_top10pct_km,25,z span in top 10%
+D_range_top10pct_km,"[1.5,3.0]",D range in top 10%
+SD_range_top10pct_km,"[7.5,9.1]",S/D range in top 10%
+SD_mean_top10pct_km,8.41562197945149,Mean S/D in top 10%
+z_identifiability,POOR,Identifiability class (config thresholds)
+obs_S_in_SD_range,NO,Observed S/D in top-10% S/D range?
+n_S_match_10pct,26,Models with S_sim within 10% of S_obs
+best_RMS_km,0.0951147899031639,Absolute best RMS
+RMS_improvement_pct,75.5,RMS improvement over flat model
+best_theta_deg,35,Best-fit theta
+best_z_km,20,Best-fit z
+best_D_km,2,Best-fit D

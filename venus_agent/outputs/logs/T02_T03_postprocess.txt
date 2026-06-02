@@ -1,0 +1,16 @@
+T02/T03 Site1 post-process
+Timestamp: 2026-05-22 11:52:43
+
+Source CSV: C:\venus\venus_agent\csvdata\Moruzzi_Site1.csv
+Canonical kinematic metrics from user run:
+  S_mean=19.3251, max_relief=0.7761, S/D=12.8834, D_geom=0.0295
+Reconstructed profile az=124 deg, S_calc=19.3513 (err=0.0263 km2)
+
+=== T02 acceptance (from user CSV) ===
+[PASS] S_mean 18-25 km2 (=19.325)
+[PASS] max_relief 0.6-1.0 km (=0.776)
+[PASS] 5-profile S spread < 15% (=6.9%)
+
+=== T03 acceptance ===
+[PASS] D_lit, D_geom, D_ridge recorded separately
+[PASS] S/D_lit ~ 14 km (=12.88, Moruzzi z=15)

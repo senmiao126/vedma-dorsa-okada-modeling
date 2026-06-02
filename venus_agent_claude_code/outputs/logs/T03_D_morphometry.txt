@@ -1,0 +1,73 @@
+========================================
+T03 D DEFINITIONS & MORPHOMETRY — 2026-05-27 11:42:42
+========================================
+
+--- 1. Loading avg profile ---
+Loaded 500 points, x range: [0.00, 59.71] km
+
+--- 2. compute_site1_profile_metrics ---
+        S_excess_full_km2: 19.9733
+            max_relief_km: 0.6847
+                x_peak_km: 44.0321
+      peak_frac_from_west: 0.7375
+        width_half_max_km: 22.0161
+    asymmetry_ratio_Sw_Se: 1.4149
+     slope_west_km_per_km: 0.0102
+     slope_east_km_per_km: -0.0283
+        profile_length_km: 59.7066
+                n_samples: 500
+
+S_excess_full_km2:    19.9733
+max_relief_km:        0.6847
+x_peak_km:            44.0321 (73.7% from west)
+FWHM_km:              22.0161
+asymmetry Sw/Se:      1.4149 (1.4=west steeper, >1=east steeper)
+slope_west_km_per_km: 0.010217
+slope_east_km_per_km: -0.028274
+profile_length_km:    59.7066
+
+--- 3. flexural_slip_restore ---
+=== D_full (full profile arc-chord) ===
+D_full:      0.049956 km
+L_arc_full:  59.756556 km
+L0_full:     59.706600 km
+
+=== D_ridge (ridge segment arc-chord, RidgeFrac=0.05) ===
+D_ridge:      0.049956 km
+L_arc_ridge:  59.756556 km
+L0_ridge:     59.706600 km
+idx_ridge:    [1, 500]
+threshold_km: 0.034235 km
+ridge_extent_width: 59.71 km
+
+=== D_ridge (ridge segment arc-chord, RidgeFrac=0.10) ===
+D_ridge:      0.049956 km
+L0_ridge:     59.706600 km
+
+--- 4. D Definitions Summary ---
+D_lit   = 1.5000 km  (Moruzzi Table 2 fault slip, model parameter)
+D_geom  = 0.049956 km  (arc-chord over full profile, NOT for S/D)
+D_ridge = 0.049956 km  (arc-chord within ridge segment, RidgeFrac=0.05)
+
+--- 5. S/D Ratios ---
+S / D_lit   = 13.32 km  (literature benchmark only)
+S / D_ridge = 399.82 km  (candidate independent observable)
+S / D_geom  = 399.82 km  (H_bad, no tectonic meaning)
+
+--- 6. S/D_lit vs z check ---
+S/D_lit = 13.32 km vs Moruzzi z = 15 km
+Difference: 11.2% (target: < 20%)
+
+--- 7. Exporting T03_morphometry_full.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T03_morphometry_full.csv (20 rows)
+
+========================================
+T03 ACCEPTANCE CHECKLIST
+========================================
+[PASS] 3 D types recorded:
+       D_lit   = 1.5000 km (Moruzzi fault slip)
+       D_geom  = 0.049956 km (full-profile arc-chord)
+       D_ridge = 0.049956 km (ridge-segment arc-chord)
+[PASS] S/D_primary = 13.32 km (same order as z=15 km)
+[PASS] D_geom correctly NOT used as S/D denominator
+[PASS] D_ridge computed as candidate independent observable

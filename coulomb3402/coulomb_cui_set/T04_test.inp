@@ -1,0 +1,39 @@
+Moruzzi 2023 Vedma Dorsa Site 1 - preferred Coulomb thrust model
+28.7N 159.3E | dip=25 deg D=1.5 km z=15 km | taper 10x5 km x5 patches
+#reg1=  0  #reg2=  0   #fixed=   5  sym=  1
+ PR1=       .250      PR2=       .250    DEPTH=        0.0
+  E1=   0.800000E+06   E2=   0.800000E+06
+XSYM=       .000     YSYM=       .000
+FRIC=       .400
+S1DR=    24.0001     S1DP=      0.0001    S1IN=    100.000     S1GD=   .000000
+S3DR=   114.0001     S3DP=      0.0001    S3IN=     30.000     S3GD=   .000000
+S2DR=    89.9999     S2DP=     -89.999    S2IN=      0.000     S2GD=   .000000
+
+  #   X-start    Y-start     X-fin      Y-fin   Kode  rt.lat    reverse   dip angle     top      bot
+xxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx
+  1      2.2401    -25.9139     31.8834     24.7700   100   0.0000    488.5414     25.0000      0.5283     14.4717   taper-1
+  1      4.4801    -24.3279     31.5991     22.0401   100   0.0000    488.5414     25.0000      1.0565     13.9435   taper-2
+  1      6.7202    -22.7418     31.3149     19.3101   100   0.0000    488.5414     25.0000      1.5848     13.4152   taper-3
+  1      8.9602    -21.1558     31.0307     16.5802   100   0.0000    488.5414     25.0000      2.1131     12.8869   taper-4
+  1     11.2003    -19.5697     30.7464     13.8502   100   0.0000    488.5414     25.0000      2.6414     12.3586   taper-5
+
+    Grid Parameters
+  1  ----------------------------  Start-x =        0.0000000
+  2  ----------------------------  Start-y =      -30.0000000
+  3  --------------------------   Finish-x =       60.0500000
+  4  --------------------------   Finish-y =       30.0500000
+  5  ------------------------  x-increment =        0.1000000
+  6  ------------------------  y-increment =        0.1000000
+     Size Parameters
+  1  --------------------------  Plot size =        1.0000000
+  2  --------------  Shade/Color increment =        0.1000000
+  3  ------  Exaggeration for disp.& dist. =        1.0000000
+
+Cross section default
+  1  ----------------------------  Start-x =        0.0000000
+  2  ----------------------------  Start-y =        0.0000000
+  3  --------------------------   Finish-x =       60.0500000
+  4  --------------------------   Finish-y =        0.0000000
+  5  ------------------  Distant-increment =        0.1000000
+  6  ----------------------------  Z-depth =        0.0000000
+  7  ------------------------  Z-increment =        1.0000000

@@ -1,0 +1,85 @@
+========================================
+T00 ENVIRONMENT CHECK — 2026-05-27 11:30:15
+========================================
+
+Status: PASS
+
+=== 1. MATLAB Environment ===
+MATLAB version: 9.10.0.1602886 (R2021a)
+Image Processing Toolbox: YES (v11.3)
+Other key toolboxes: Statistics and ML, Optimization, Curve Fitting, Mapping, Signal Processing, Parallel Computing
+
+=== 2. Required Files (all OK) ===
+[OK] Vedma_Site1_Fusion.mat       — C:\venus\full_map\Vedma_Site1_Fusion.mat
+[OK] Venus_Kinematic_Analysis.m    — C:\venus\full_map\Venus_Kinematic_Analysis.m
+[OK] Site1_Vedma_Moruzzi2023.inp  — C:\venus\coulomb3402\coulomb_cui_set\Site1_Vedma_Moruzzi2023.inp
+[OK] mosaic_allstereo.img          — C:\venus\stereo high\mosaic_allstereo.img
+[OK] gtdr_merc.img                — C:\venus\GTDR\gtdr_merc.img
+[OK] Venus_Global_Map.mat         — C:\venus\Venus_Global_Map.mat
+[OK] Vedma_Site2_Fusion.mat       — C:\venus\full_map\Vedma_Site2_Fusion.mat
+[OK] Vedma_Site3_Fusion.mat       — C:\venus\full_map\Vedma_Site3_Fusion.mat
+[OK] Vedma_Site1_SAR.tif          — C:\venus\full_map\Vedma_Site1_SAR.tif
+[OK] Vedma_Site1_DEM.tif          — C:\venus\full_map\Vedma_Site1_DEM.tif
+[OK] compute_site1_profile_metrics.m — C:\venus\full_map\compute_site1_profile_metrics.m
+[OK] flexural_slip_restore.m      — C:\venus\full_map\flexural_slip_restore.m
+[OK] Okada_halfspace_one.m        — C:\venus\coulomb3402\sources\Okada_halfspace_one.m
+[OK] Moruzzi_Site1.csv (baseline) — C:\venus\venus_agent\csvdata\Moruzzi_Site1.csv
+
+=== 3. Vedma_Site1_Fusion.mat Summary ===
+Variables loaded: 21
+  Z_fused:             single  [194 × 193]      (crop DEM)
+  Z_fused_full:         single  [900 × 1218]     (full DEM)
+  sar_mosaic:           double  [1549 × 1306]    (crop SAR)
+  sar_mosaic_full:      double  [7178 × 8202]    (full SAR)
+  lon_final_dem / lat_final_dem:  cropped coords
+  vedma_site_center_lat: 28.7000
+  vedma_site_center_lon: 159.3000
+
+Z_fused stats:
+  Size:            194 × 193 = 37,442 pixels
+  Valid pixels:    37,442 (100.0% — no NaNs)
+  Min:             -940.334 m (relative to Venus mean radius)
+  Max:              95.256 m
+  Mean:            -576.543 m
+
+Coordinate check:
+  lon range:   [158.755, 159.846]  center = 159.300°E
+  lat range:   [28.154,  29.250]   center = 28.702°N
+  Expected:    28.70°N, 159.30°E
+  Offset:      dlat=0.002°, dlon=0.000°
+  Within ±0.5° tolerance: YES
+
+SAR mosaic stats:
+  Size:            1549 × 1306
+  Range:           [-10.8, 22.4] dB
+
+=== 4. T00 ACCEPTANCE CHECKLIST ===
+[PASS] Vedma_Site1_Fusion.mat exists and loadable
+[PASS] DEM non-empty (37,442 valid pixels, 0 NaNs)
+[PASS] Center approx 28.7°N, 159.3°E (offset: dlat=0.002°, dlon=0.000°)
+[PASS] MATLAB R2021a available with Image Processing Toolbox v11.3
+[PASS] All 10 additional data/script files present
+[PASS] All fallback scripts available (Fusion.m, GTDR, Stereo)
+[PASS] Output directory structure created
+
+=== 5. Overall T00 Status ===
+Status: PASS — ready for T01
+Next task: T01 Fusion.mat QA
+Note: No PDS download performed (per plan rule 1).
+
+========================================
+=== Files Created (T00) ===
+========================================
+  C:\venus\venus_agent_claude_code\outputs\logs\T00_env_check.txt          (this file)
+  C:\venus\venus_agent_claude_code\outputs\logs\T00_check_mat.m            (MATLAB script)
+  C:\venus\venus_agent_claude_code\outputs\figures\                         (dir, empty)
+  C:\venus\venus_agent_claude_code\outputs\tables\                          (dir, empty)
+  C:\venus\venus_agent_claude_code\outputs\profiles\                        (dir, empty)
+  C:\venus\venus_agent_claude_code\outputs\logs\                            (dir)
+  C:\venus\venus_agent_claude_code\reports\                                 (dir, empty)
+
+Also created at plan-specified path:
+  C:\venus\venus_agent\outputs\logs\T00_env_check.txt
+  C:\venus\venus_agent\outputs\logs\T00_check_mat.m
+  C:\venus\venus_agent\outputs\{figures,tables,profiles,logs}\
+  C:\venus\venus_agent\reports\

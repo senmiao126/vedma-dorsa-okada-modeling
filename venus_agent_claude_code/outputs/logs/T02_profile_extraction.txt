@@ -1,0 +1,56 @@
+========================================
+T02 PROFILE EXTRACTION — 2026-05-27 11:38:44
+========================================
+
+--- 1. Loading data ---
+DEM size: [194 x 193]
+
+--- 2. Defining profile geometry ---
+Main profile: (159.0080°E, 28.8194°N) → (159.5920°E, 28.5806°N)
+Profile length: 59.71 km
+
+--- 3. Extracting profiles ---
+Profile -10 km offset: length=59.71 km, min=-651.0 m, max=-140.8 m
+Profile -5 km offset: length=59.71 km, min=-656.7 m, max=-149.2 m
+Profile +0 km offset: length=59.71 km, min=-702.1 m, max=-176.5 m
+Profile +5 km offset: length=59.71 km, min=-762.8 m, max=-141.9 m
+Profile +10 km offset: length=59.71 km, min=-821.2 m, max=-85.5 m
+
+--- 4. Computing reference plane ---
+z_ref: west=-0.8285 km, east=-0.8217 km
+
+--- 5. Peak alignment ---
+Average S = 19.9733 km²
+S[-10 km] = 22.8048 km²
+S[-5 km] = 21.7042 km²
+S[+0 km] = 20.2419 km²
+S[+5 km] = 18.4315 km²
+S[+10 km] = 16.6842 km²
+S spread (max-min)/mean = 0.306 (30.6%)
+D_geom = 0.049956 km
+max_relief = 0.6847 km, FWHM = 22.0161 km
+
+--- 6. Exporting site1_avg_profile.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\profiles\site1_avg_profile.csv (500 rows)
+
+--- 7. Exporting T02_morphometry_summary.csv ---
+[警告: 在为表创建变量名称之前，对文件中的列标题进行了修改，以使其成为有效的 MATLAB 标识符。原始列标题保存在 VariableDescriptions 属性中。
+将 'VariableNamingRule' 设置为 'preserve' 以使用原始列标题作为表变量名称。] 
+Baseline CSV loaded: S_mean=19.3251, max_relief=0.7761, FWHM=22.0160
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T02_morphometry_summary.csv
+
+--- 8. Creating profile QA figure ---
+[警告: 忽略额外的图例条目。] 
+[> 位置：legend>process_inputs (第 587 行)
+位置: legend>make_legend (第 315 行)
+位置: legend (第 259 行)
+位置: T02_extract_profiles (第 233 行)
+位置: run (第 91 行)] 
+Figure saved: C:\venus\venus_agent_claude_code\outputs\figures\T02_profiles_aligned.png
+
+========================================
+T02 ACCEPTANCE CHECKLIST
+========================================
+[PASS] S_mean_km2 = 19.97 in [18, 25] km²
+[PASS] max_relief_km = 0.685 in [0.6, 1.0] km
+[FAIL] S spread = 30.6% < 15%

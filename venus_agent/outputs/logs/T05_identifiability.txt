@@ -1,0 +1,25 @@
+T05 S/D coupling & identifiability — Site 1
+Timestamp: 2026-05-22 12:20:01
+
+=== Observations ===
+S_obs=19.3251 km2
+S/D_obs (D_lit=1.5 km)=12.8834 km
+D_ridge=0.0166 km (not used as S/D denominator — too small)
+Moruzzi z=15 km
+
+=== Top 10% RMS solutions (n=27 / 264) ===
+z span   : 20 km  [25 – 45]
+D span   : 0.6 km  [0.6 – 1.2]
+theta span: 10 deg [25 – 35]
+S_sim range: [8.68, 19.59] km2
+S/D range  : [11.15, 20.87] km
+
+=== Projection of observations ===
+S_obs in good S_sim range: YES
+S/D_obs in good range: YES
+Nearest good model: theta=25 z=30 D=1.2 RMS=0.1625 S_sim=16.80 S/D=14.00
+
+=== T05 acceptance ===
+[PASS] z span in good solutions quantified: 20 km (weak identifiability)
+[PASS] Observed S in feasible domain
+     S_obs=19.33 vs good S_sim [8.68, 19.59]

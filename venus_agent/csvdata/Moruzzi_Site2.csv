@@ -1,0 +1,2 @@
+site,baseline_mode,S_mean_km2,S_over_D_primary,S_over_D_sum,Dz_product_km2,z_weighted_km,L0_km,D_geom_km,H_bad_km,baseline_west_m,baseline_east_m,max_relief_km,fwhm_km,run_timestamp,S_off_-5km,S_off_0km,S_off_5km
+2,plain_gridmean,33.69275,67.3855,37.43639,11,12.2222222222222,172.375196117876,0.02289043,1471.914,-782.6659,-649.9385,0.5938256,52.5070737673692,20260522_114907,36.3924407958984,33.3271408081055,31.3956069946289

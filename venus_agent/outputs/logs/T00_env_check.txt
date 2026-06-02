@@ -1,0 +1,244 @@
+T00 Environment Check
+Timestamp: 2026-05-22 11:25:03
+Task: T00 | venus-vedma-local-pilot | Site 1
+Config: C:\venus\venus_agent\config\site1.yaml
+
+=== 1. MATLAB ===
+Version: 9.10.0.1602886 (R2021a)
+Image Processing Toolbox: YES
+
+=== 2. Required files ===
+OK : C:\venus\full_map\Vedma_Site1_Fusion.mat
+OK : C:\venus\full_map\Venus_Kinematic_Analysis.m
+OK : C:\venus\coulomb3402\coulomb_cui_set\Site1_Vedma_Moruzzi2023.inp
+OK : C:\venus\full_map\Moruzzi_Site1_profiles_20260519_115450.csv
+OK : C:\venus\金星处理代码\Venus_Data_Fusion.m
+OK : C:\venus\coulomb3402\sources\Okada_halfspace_one.m
+OK : C:\venus\stereo high\mosaic_allstereo.img
+OK : C:\venus\GTDR\gtdr_merc.img
+
+=== 3. Vedma_Site1_Fusion.mat summary ===
+Variables (21): Z_fused, Z_fused_full, imgPath, lat_final_dem, lat_final_dem_full, lat_sar, lat_sar_full, lon_final_dem, lon_final_dem_full, lon_sar, lon_sar_full, sar_mosaic, sar_mosaic_full, site_cfg, site_num, target_lat, target_lon, vedma_site_center_lat, vedma_site_center_lon, vedma_site_num, vedma_site_tag
+Z_fused size: [194 x 193]
+Z_fused valid pixels: 37442 / 37442 (100.0%)
+Z_fused range (km): min=-940.334, max=95.256, mean=-576.543
+DEM grid lon: [158.755, 159.846] deg, center=159.300
+DEM grid lat: [28.154, 29.250] deg, center=28.702
+Expected center: 28.7 N, 159.3 E
+Center offset: dlat=0.002 deg, dlon=0.000 deg
+Center within tolerance (±0.5 deg): YES
+sar_mosaic size: [1549 x 1306], valid=2022994
+SAR grid lon: [158.750, 159.850], lat: [28.150, 29.250]
+vedma_site_center_lat: 28.7000
+vedma_site_center_lon: 159.3000
+
+=== 4. T00 acceptance checklist ===
+[PASS] Vedma_Site1_Fusion.mat exists and loads
+[PASS] DEM non-empty (Z_fused has valid pixels)
+[PASS] Center approx 28.7 N, 159.3 E
+[PASS] Image Processing Toolbox available
+
+=== 5. Overall T00 status ===
+Status: PASS — ready for T01
+Next task: T01 Fusion.mat QA
+Note: No PDS download performed (per plan).
+========================================
+T00 ENVIRONMENT CHECK — 2026-05-27 11:30:15
+========================================
+
+--- 1. MATLAB Environment ---
+MATLAB version: 9.10.0.1602886 (R2021a)
+Release: 2021a
+Toolboxes:
+  [5G Toolbox] 2.2 (R2021a)
+  [AUTOSAR Blockset] 2.4 (R2021a)
+  [Aerospace Blockset] 5.0 (R2021a)
+  [Aerospace Toolbox] 4.0 (R2021a)
+  [Antenna Toolbox] 5.0 (R2021a)
+  [Audio Toolbox] 3.0 (R2021a)
+  [Automated Driving Toolbox] 3.3 (R2021a)
+  [Bioinformatics Toolbox] 4.15.1 (R2021a)
+  [Communications Toolbox] 7.5 (R2021a)
+  [Computer Vision Toolbox] 10.0 (R2021a)
+  [Control System Toolbox] 10.10 (R2021a)
+  [Curve Fitting Toolbox] 3.5.13 (R2021a)
+  [DDS Blockset] 1.0 (R2021a)
+  [DO Qualification Kit] 3.11 (R2021a)
+  [DSP System Toolbox] 9.12 (R2021a)
+  [Data Acquisition Toolbox] 4.3 (R2021a)
+  [Database Toolbox] 10.1 (R2021a)
+  [Datafeed Toolbox] 6.0 (R2021a)
+  [Deep Learning HDL Toolbox] 1.1 (R2021a)
+  [Deep Learning Toolbox] 14.2 (R2021a)
+  [Econometrics Toolbox] 5.6 (R2021a)
+  [Embedded Coder] 7.6 (R2021a)
+  [Filter Design HDL Coder] 3.1.9 (R2021a)
+  [Financial Instruments Toolbox] 3.2 (R2021a)
+  [Financial Toolbox] 6.1 (R2021a)
+  [Fixed-Point Designer] 7.2 (R2021a)
+  [Fuzzy Logic Toolbox] 2.8.1 (R2021a)
+  [GPU Coder] 2.1 (R2021a)
+  [Global Optimization Toolbox] 4.5 (R2021a)
+  [HDL Coder] 3.18 (R2021a)
+  [HDL Verifier] 6.3 (R2021a)
+  [IEC Certification Kit] 3.17 (R2021a)
+  [Image Acquisition Toolbox] 6.4 (R2021a)
+  [Image Processing Toolbox] 11.3 (R2021a)
+  [Instrument Control Toolbox] 4.4 (R2021a)
+  [LTE Toolbox] 3.5 (R2021a)
+  [Lidar Toolbox] 1.1 (R2021a)
+  [MATLAB] 9.10 (R2021a)
+  [MATLAB Coder] 5.2 (R2021a)
+  [MATLAB Compiler] 8.2 (R2021a)
+  [MATLAB Compiler SDK] 6.10 (R2021a)
+  [MATLAB Parallel Server] 7.4 (R2021a)
+  [MATLAB Report Generator] 5.10 (R2021a)
+  [Mapping Toolbox] 5.1 (R2021a)
+  [Mixed-Signal Blockset] 2.0 (R2021a)
+  [Model Predictive Control Toolbox] 7.1 (R2021a)
+  [Model-Based Calibration Toolbox] 5.10 (R2021a)
+  [Motor Control Blockset] 1.2 (R2021a)
+  [Navigation Toolbox] 2.0 (R2021a)
+  [OPC Toolbox] 5.0.2 (R2021a)
+  [Optimization Toolbox] 9.1 (R2021a)
+  [Parallel Computing Toolbox] 7.4 (R2021a)
+  [Partial Differential Equation Toolbox] 3.6 (R2021a)
+  [Phased Array System Toolbox] 4.5 (R2021a)
+  [Polyspace Bug Finder] 3.4 (R2021a)
+  [Polyspace Bug Finder Server] 3.4 (R2021a)
+  [Polyspace Code Prover] 10.4 (R2021a)
+  [Polyspace Code Prover Server] 10.4 (R2021a)
+  [Powertrain Blockset] 1.9 (R2021a)
+  [Predictive Maintenance Toolbox] 2.3 (R2021a)
+  [RF Blockset] 8.1 (R2021a)
+  [RF Toolbox] 4.1 (R2021a)
+  [ROS Toolbox] 1.3 (R2021a)
+  [Radar Toolbox] 1.0 (R2021a)
+  [Reinforcement Learning Toolbox] 2.0 (R2021a)
+  [Risk Management Toolbox] 1.9 (R2021a)
+  [Robotics System Toolbox] 3.3 (R2021a)
+  [Robust Control Toolbox] 6.10 (R2021a)
+  [Satellite Communications Toolbox] 1.0 (R2021a)
+  [Sensor Fusion and Tracking Toolbox] 2.1 (R2021a)
+  [SerDes Toolbox] 2.1 (R2021a)
+  [Signal Processing Toolbox] 8.6 (R2021a)
+  [SimBiology] 6.1 (R2021a)
+  [SimEvents] 5.10 (R2021a)
+  [Simscape] 5.1 (R2021a)
+  [Simscape Driveline] 3.3 (R2021a)
+  [Simscape Electrical] 7.5 (R2021a)
+  [Simscape Fluids] 3.2 (R2021a)
+  [Simscape Multibody] 7.3 (R2021a)
+  [Simulink] 10.3 (R2021a)
+  [Simulink 3D Animation] 9.2 (R2021a)
+  [Simulink Check] 5.1 (R2021a)
+  [Simulink Code Inspector] 3.8 (R2021a)
+  [Simulink Coder] 9.5 (R2021a)
+  [Simulink Compiler] 1.2 (R2021a)
+  [Simulink Control Design] 5.7 (R2021a)
+  [Simulink Coverage] 5.2 (R2021a)
+  [Simulink Design Optimization] 3.9.1 (R2021a)
+  [Simulink Design Verifier] 4.5 (R2021a)
+  [Simulink Desktop Real-Time] 5.12 (R2021a)
+  [Simulink PLC Coder] 3.4 (R2021a)
+  [Simulink Real-Time] 7.1 (R2021a)
+  [Simulink Report Generator] 5.10 (R2021a)
+  [Simulink Requirements] 1.7 (R2021a)
+  [Simulink Test] 3.4 (R2021a)
+  [SoC Blockset] 1.4 (R2021a)
+  [Spreadsheet Link] 3.4.5 (R2021a)
+  [Stateflow] 10.4 (R2021a)
+  [Statistics and Machine Learning Toolbox] 12.1 (R2021a)
+  [Symbolic Math Toolbox] 8.7 (R2021a)
+  [System Composer] 2.0 (R2021a)
+  [System Identification Toolbox] 9.14 (R2021a)
+  [Text Analytics Toolbox] 1.7 (R2021a)
+  [UAV Toolbox] 1.1 (R2021a)
+  [Vehicle Dynamics Blockset] 1.6 (R2021a)
+  [Vehicle Network Toolbox] 5.0 (R2021a)
+  [Vision HDL Toolbox] 2.3 (R2021a)
+  [WLAN Toolbox] 3.2 (R2021a)
+  [Wavelet Toolbox] 5.6 (R2021a)
+  [Wireless HDL Toolbox] 2.2 (R2021a)
+
+Image Processing Toolbox licensed: 1
+
+--- 2. Core File Existence ---
+  [OK] Vedma_Site1_Fusion.mat
+  [OK] Venus_Kinematic_Analysis.m
+  [OK] Site1_Vedma_Moruzzi2023.inp
+  [OK] mosaic_allstereo.img
+  [OK] gtdr_merc.img
+  [OK] Venus_Global_Map.mat
+  [OK] Vedma_Site2_Fusion.mat
+  [OK] Vedma_Site3_Fusion.mat
+  [OK] Vedma_Site1_SAR.tif
+  [OK] Vedma_Site1_DEM.tif
+  [OK] compute_site1_profile_metrics.m
+  [OK] flexural_slip_restore.m
+  [OK] Okada_halfspace_one.m
+  [OK] Moruzzi_Site1.csv (baseline)
+
+--- 3. Load Vedma_Site1_Fusion.mat ---
+Loaded successfully. Variables:
+  Z_fused                    single      [194x193]
+  Z_fused_full               single      [900x1218]
+  imgPath                    char        [1x18]
+  lat_final_dem              double      [1x194]
+  lat_final_dem_full         double      [1x900]
+  lat_sar                    double      [1x1549]
+  lat_sar_full               double      [1x7178]
+  lon_final_dem              double      [1x193]
+  lon_final_dem_full         double      [1x1218]
+  lon_sar                    double      [1x1306]
+  lon_sar_full               double      [1x8202]
+  sar_mosaic                 double      [1549x1306]
+  sar_mosaic_full            double      [7178x8202]
+  site_cfg                   struct      [1x1]
+  site_num                   double      [1x1]
+  target_lat                 double      [1x2]
+  target_lon                 double      [1x2]
+  vedma_site_center_lat      double      [1x1]
+  vedma_site_center_lon      double      [1x1]
+  vedma_site_num             double      [1x1]
+  vedma_site_tag             char        [1x5]
+
+--- 4. DEM Check (Z_fused) ---
+Z_fused:  class=single,  size=[194x193],  min=-940.3340 km,  max=95.2559 km
+Z_fused is non-empty: 1
+Z_fused has NaNs: 0,  fraction_NaN=0.000
+
+--- 5. Coordinate Check ---
+lon_final_dem:  range [158.7551, 159.8458]  center=159.3004°E
+lat_final_dem:  range [28.1535, 29.2499]  center=28.7017°N
+Expected center: 28.7°N, 159.3°E
+Actual center:   28.70°N, 159.30°E
+Offset: dlon=0.00°, dlat=0.00°
+
+--- 6. SAR Mosaic Check ---
+sar_mosaic: class=double, size=[1549x1306], min=-10.8000, max=22.4000
+
+--- 7. Site Configuration ---
+                   lat: 28.7000
+                   lon: 159.3000
+             delta_lat: 0.5500
+             delta_lon: 0.5500
+                  name: 'Site 1 (southern Vedma)'
+              file_tag: 'Site1'
+    n_profiles_moruzzi: 5
+            target_lat: [28.1500 29.2500]
+            target_lon: [158.7500 159.8500]
+              mat_file: 'c:\venus\full_map\Vedma_Site1_Fusion.mat'
+
+
+========================================
+T00 ACCEPTANCE CHECKLIST
+========================================
+[ ] Vedma_Site1_Fusion.mat exists and loadable
+[ ] DEM non-empty
+[ ] Center approx 28.7N, 159.3E
+[ ] MATLAB available with Image Processing Toolbox
+[ ] All required scripts present
+[ ] Coulomb input file present
+[ ] Output directory structure created
+

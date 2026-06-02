@@ -1,0 +1,2 @@
+n_models,n_good_top10pct,z_span_km,D_span_km,theta_span_deg,S_sim_min_km2,S_sim_max_km2,S_over_D_min,S_over_D_max,S_obs_km2,S_over_D_obs,D_lit_km,D_ridge_km,S_obs_in_good_range,S_over_D_obs_in_good_range,z_identifiability,rms_min_good,rms_median_good
+264,27,20,0.6,10,8.67883354268525,19.5901654332183,11.1524410861056,20.8662299090606,19.32505,12.88337,1.5,0.01658,1,1,weak,0.142376068863092,0.164898834114118

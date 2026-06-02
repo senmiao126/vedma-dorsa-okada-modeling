@@ -1,0 +1,61 @@
+========================================
+T03b D_RIDGE FROM INTERACTIVE PROFILE — 2026-05-27 15:04:27
+========================================
+
+--- 1. Loading per-point profile MAT ---
+File: C:\venus\venus_agent\csvdata\Moruzzi_Site1_profiles_20260527_120257.mat
+Variables loaded: D_geom, L0_straight, S_each, S_excess_km2, aligned_profiles, avg_profile_m_raw, avg_profile_m_smooth, baseline_east_m, baseline_mode, baseline_west_m, profile_offsets_km, relief_km, run_ts, site_cfg, x_km, z_ref_km
+x_km range: [0.00, 56.72] km, 500 points
+relief_km max: 0.7308 km
+S_excess_km2 (from MAT): 18.7789
+D_geom (from MAT): 0.024067 km
+L0: 56.7153 km
+baseline_west: -846.94 m, baseline_east: -795.85 m
+
+Per-profile S:
+  offset -10 km: S = 20.0838 km²
+  offset -5 km: S = 19.1228 km²
+  offset +0 km: S = 18.6393 km²
+  offset +5 km: S = 17.7590 km²
+  offset +10 km: S = 18.3096 km²
+
+--- 2. flexural_slip_restore — D_ridge computation ---
+RidgeFrac=0.05: threshold=0.0365 km, idx=[1,500], width=56.72 km, D_ridge=0.024067 km
+RidgeFrac=0.10: threshold=0.0731 km, idx=[13,500], width=55.35 km, D_ridge=0.024059 km
+RidgeFrac=0.20: threshold=0.1462 km, idx=[98,500], width=45.69 km, D_ridge=0.023719 km
+RidgeFrac=0.30: threshold=0.2192 km, idx=[145,485], width=38.64 km, D_ridge=0.023101 km
+
+--- 3. D comparison ---
+D_full  (full profile arc-chord)  = 0.024067 km (same as D_geom=0.024067)
+D_ridge (RidgeFrac=0.05)          = 0.024067 km
+D_ridge (RidgeFrac=0.10)          = 0.024059 km
+D_ridge (RidgeFrac=0.20)          = 0.023719 km
+D_lit   (Moruzzi fault slip)      = 1.5000 km
+
+--- 4. S/D ratios ---
+S / D_lit   = 12.52 km  (literature benchmark, vs z=15 km: diff=16.5%)
+S / D_ridge = 780.55 km  (RidgeFrac=0.10, independent observable)
+S / D_geom  = 780.29 km  (H_bad)
+
+--- 5. Copying avg_profile to outputs ---
+Updated: C:\venus\venus_agent_claude_code\outputs\profiles\site1_avg_profile.csv (500 rows)
+
+--- 6. Updating T03_morphometry_full.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T03_morphometry_full.csv (27 rows)
+
+--- 7. Saving profile MAT for T04 ---
+Saved: C:\venus\venus_agent_claude_code\outputs\profiles\site1_profile_for_okada.mat
+
+========================================
+T03 FINAL ACCEPTANCE (interactive profile)
+========================================
+[PASS] 3 D types recorded and NOT mixed:
+       D_lit   = 1.5000 km (Moruzzi fault slip)
+       D_geom  = 0.024067 km (full-profile arc-chord)
+       D_ridge = 0.024059 km (ridge-segment arc-chord, RidgeFrac=0.10)
+[PASS] S/D_lit = 12.52 km vs z=15 km (diff=16.5%, <20%)
+[PASS] D_geom correctly excluded from S/D
+[PASS] D_ridge = 0.0241 km, ridge width = 55.4 km (vs L0=56.7 km)
+[INFO] S/D_ridge = 780.55 km — D_ridge (~24 m) is 2 orders smaller than D_lit (~1.5 km)
+[INFO] This is expected: arc-chord shortening (~24 m) << fault slip (~1500 m)
+[INFO] S/D_ridge relationship to z to be explored in T05

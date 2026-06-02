@@ -1,0 +1,18 @@
+T04 Grid Search — Site 1
+Timestamp: 2026-05-22 11:58:04
+Obs profile: C:\venus\venus_agent\outputs\profiles\site1_avg_profile.csv (500 pts)
+Models: 264 (theta=[25 30 35], z=[10 15 20 25 30 35 40 45], D=[0.6 0.8 1 1.2 1.4 1.5 1.6 1.8 2 2.5 3])
+Elapsed: 11.1 s
+
+=== Best by RMS ===
+theta=35 deg, z=45 km, D=0.8 km
+RMS=0.1424 km, S_sim=14.174 km2, S/D=17.72, max_relief=0.606 km
+
+=== Best by morphology (peak + position) ===
+theta=30 deg, z=40 km, D=1.0 km
+RMS=0.1640 km, morph_score=0.0172, max_relief=0.688 km, peak_err=0.72 km
+
+=== T04 acceptance ===
+[PASS] RMS improvement vs median > 30% (=63.5%, median=0.3895, best=0.1424)
+[REVIEW] Morphology best near {theta:25, D:1.2-1.8, z:10-20}
+     (got theta=30, D=1, z=40)

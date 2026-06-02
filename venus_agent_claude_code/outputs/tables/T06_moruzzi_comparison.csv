@@ -1,0 +1,23 @@
+parameter,this_study_value,this_study_method,moruzzi_2023_value,moruzzi_source,order_match,notes
+theta_preferred_deg,35,Okada grid search min-RMS,25,Table 2 preferred,NO,"Steeper dip in our model; single-fault vs 5-patch taper likely cause"
+theta_S_match_deg,30,Okada grid search S-match,,—,—,"Closer to Moruzzi range [25,30]"
+z_preferred_km,20,Okada grid search min-RMS,15,Table 2 preferred,SAME,"Same order (~10-20 km); both in crustal depth range"
+z_S_match_km,40,Okada grid search S-match,,—,NO,"Deep; S-matching trades z vs D"
+D_preferred_km,2,Okada grid search min-RMS,1.5,Table 2 preferred,SAME,"Same order (1-2 km); within Moruzzi global range [1.0,2.0]"
+D_S_match_km,2.5,Okada grid search S-match,,—,NO,"Higher; needed to match S_obs=18.78"
+S_km2,18.78,Venus_Kinematic_Analysis interactive,"Not directly reported",—,—,—
+max_relief_km,0.731,Venus_Kinematic_Analysis interactive,"Not directly reported",—,—,"Consistent with ridge-scale relief"
+fwhm_km,20.69,Venus_Kinematic_Analysis interactive,"Not directly reported",—,—,—
+L0_km,56.72,Venus_Kinematic_Analysis interactive,"Not directly reported",—,—,—
+S_over_D_lit_km,12.52,Computed (S/D_lit=18.78/1.5),"z=15 (implied)",Table 2 preferred,SAME,"Diff 16.5% < 20% — S/D_lit same order as z"
+baseline_mode,plain_gridmean,Grid-mean of E-W plains,"Not specified",—,—,—
+elastic_E_GPa,80,Fixed (same as Moruzzi),80,"Section 4 / Table 1",EXACT,"Same Young's modulus"
+elastic_nu,0.25,Fixed (same as Moruzzi),0.25,"Section 4 / Table 1",EXACT,"Same Poisson ratio"
+taper_along_strike_km,10,Moruzzi taper in inp file,10,"Section 4",EXACT,"Same taper along strike"
+taper_down_dip_km,5,Moruzzi taper in inp file,5,"Section 4",EXACT,"Same taper down dip"
+RMS_improvement_pct,75.5,vs flat null model,">30 (qualitative)",—,YES,"Model clearly captures signal"
+z_identifiability_good_theta_span_km,5—10,Per fixed theta (30-35 deg),"Not quantified",—,—,"Good identifiability when theta constrained"
+profile_asymmetry,0.85 (east steeper),compute_site1_profile_metrics,"Not reported",—,—,Sw/Se<1 indicates east flank steeper
+S_spread_pct,12.4,5 profiles CV,"Not reported",—,—,"Consistent profile extraction"
+D_geom_km,0.024,Arc-chord full profile (not for S/D),"Not applicable",—,—,"~24 m; confirms fold is very gentle"
+D_ridge_km,0.024,Arc-chord ridge segment,"Not applicable",—,—,"~24 m; too small for S/D denominator"

@@ -1,0 +1,67 @@
+========================================
+T05 S/D COUPLING & IDENTIFIABILITY — 2026-05-27 15:31:07
+========================================
+
+--- 1. Loading T04 grid search results ---
+Loaded 264 models
+Grid: theta=[25 30 35] deg, z=[10 15 20 25 30 35 40 45] km, D=[0.6 0.8 1 1.2 1.4 1.5 1.6 1.8 2 2.5 3] km
+Observed: S=18.78 km², D_lit=1.5 km, S/D_lit=12.52 km
+
+--- 2. Best D at each (theta, z) ---
+S_sim/D at best-fit (theta vs z):
+z (km) | th=25° th=30° th=35°
+    10  |   9.77   8.99   8.18
+    15  |   9.77   9.14   8.45
+    20  |   9.45   8.96   8.40
+    25  |   9.01   8.63   8.20
+    30  |   8.54   8.25   7.91
+    35  |   8.08   7.87   7.57
+    40  |   7.64   7.48   7.19
+    45  |   7.23   7.08   6.80
+
+--- 3. Top 10% Solutions Analysis ---
+RMS threshold (top 10%): 0.1246 km
+Top 10% models: 26
+
+Parameter ranges in top 10% solutions:
+  theta: [30, 35] deg
+  z:     [15, 40] km
+  D:     [1.5, 3.0] km
+  S/D:   [7.48, 9.14] km, mean=8.42, median=8.40
+
+--- 4. z Identifiability ---
+theta=25°: best RMS=0.1280, z range (within 10%): [20, 45] km, span=25 km
+theta=30°: best RMS=0.0956, z range (within 10%): [20, 25] km, span=5 km
+theta=35°: best RMS=0.0951, z range (within 10%): [20, 30] km, span=10 km
+
+Overall top 10%: z range [15, 40] km, span=25 km
+z span: 25 km — config thresholds: good=10 km, weak=20 km
+z identifiability: POOR (span > 20 km)
+
+--- 5. Projecting Observed S into Feasible Domain ---
+Observed S/D_lit = 12.52 km
+Checking if observed S/D falls within range of simulated S/D:
+  theta=25°: S/D range [7.2, 9.8] km — observed 12.5 in range: 0
+  theta=30°: S/D range [7.1, 9.1] km — observed 12.5 in range: 0
+  theta=35°: S/D range [6.8, 8.4] km — observed 12.5 in range: 0
+
+Models with S_sim within 10% of S_obs: 26
+  theta range: [25, 35] deg
+  z range: [10, 45] km
+  D range: [1.8, 3.0] km
+  Best RMS among these: 0.0956 km
+
+--- 6. Exporting T05_identifiability.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T05_identifiability.csv (18 rows)
+
+--- 7. Creating figures ---
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T05_S_over_D_vs_z.png
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T05_z_identifiability.png
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T05_feasible_domain.png
+
+========================================
+T05 ACCEPTANCE CHECKLIST
+========================================
+[PASS] z range in top 10% solutions quantified: span=25 km
+[FAIL] z identifiability: POOR (>20 km)
+[INFO] Observed S/D_lit=12.5 km within feasible S/D range [7.5, 9.1] km

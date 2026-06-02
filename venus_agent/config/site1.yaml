@@ -1,0 +1,213 @@
+# Vedma Dorsa Site 1 — Agent 配置文件
+# 对齐: Moruzzi et al. (2023) Icarus 392, 115378
+# 项目: venus-vedma-local-pilot
+
+project:
+  id: venus-vedma-local-pilot
+  workspace: C:\venus\venus_agent
+  root: C:\venus
+  reference:
+    citation: "Moruzzi, S.A., Kiefer, W.S., Andrews-Hanna, J.C. (2023). Thrust faulting on Venus: Tectonic modeling of the Vedma Dorsa Ridge Belt. Icarus 392, 115378."
+    doi: "10.1016/j.icarus.2022.115378"
+
+site:
+  id: Site_1
+  name: "Vedma Dorsa — southern segment (Moruzzi Site 1)"
+  lat: 28.7
+  lon: 159.3
+  file_tag: Site1
+  trend: "NNE-SSW"
+  width_km: 20
+  strike_length_km: 55
+  crop_margin_deg: 2          # Kinematic.m 使用 ±2°；Fusion.m 为 ±3°
+  target_lat: [26.7, 30.7]    # lat ± crop_margin_deg
+  target_lon: [157.3, 161.3]  # lon ± crop_margin_deg
+
+# ---------------------------------------------------------------------------
+# 本地数据路径（禁止 PDS 下载）
+# ---------------------------------------------------------------------------
+data:
+  fusion_mat: C:\venus\full_map\Vedma_Site1_Fusion.mat
+  fusion_sar_tif: C:\venus\full_map\Vedma_Site1_SAR.tif
+  fusion_dem_tif: C:\venus\full_map\Vedma_Site1_DEM.tif
+  stereo_mosaic: "C:\venus\stereo high\mosaic_allstereo.img"
+  gtdr: C:\venus\GTDR\gtdr_merc.img
+  global_map: C:\venus\Venus_Global_Map.mat
+  sar_midr_dir: C:\venus\full_map
+  baseline_csv: C:\venus\venus_agent\csvdata\Moruzzi_Site1.csv
+
+# ---------------------------------------------------------------------------
+# MATLAB 脚本路径
+# ---------------------------------------------------------------------------
+scripts:
+  data_fusion: C:\venus\金星处理代码\Venus_Data_Fusion.m
+  kinematic_analysis: C:\venus\full_map\Venus_Kinematic_Analysis.m
+  profile_metrics: C:\venus\full_map\compute_site1_profile_metrics.m
+  flexural_slip: C:\venus\full_map\flexural_slip_restore.m
+  coulomb_inp: C:\venus\coulomb3402\coulomb_cui_set\Site1_Vedma_Moruzzi2023.inp
+  okada_halfspace: C:\venus\coulomb3402\sources\Okada_halfspace_one.m
+  coulomb_root: C:\venus\coulomb3402
+
+# ---------------------------------------------------------------------------
+# Agent 输出目录
+# ---------------------------------------------------------------------------
+outputs:
+  root: C:\venus\venus_agent\outputs
+  figures: C:\venus\venus_agent\outputs\figures
+  tables: C:\venus\venus_agent\outputs\tables
+  profiles: C:\venus\venus_agent\outputs\profiles
+  logs: C:\venus\venus_agent\outputs\logs
+  reports: C:\venus\venus_agent\reports
+
+# ---------------------------------------------------------------------------
+# Venus_Kinematic_Analysis.m 参数
+# ---------------------------------------------------------------------------
+kinematic:
+  baseline_mode: plain_gridmean   # two_plain | plain_gridmean | profile_ends
+  csv_dir: C:\venus\venus_agent\csvdata
+  csv_canonical_pattern: "Moruzzi_{SiteN}.csv"   # 每次覆盖
+  csv_archive: true                                # 另存 Moruzzi_SiteN_YYYYMMDD_HHMMSS.csv
+  profile_offsets_km: [-10, -5, 0, 5, 10]
+  n_profiles: 5
+  profile_spacing_km: 5
+  num_pts_profile: 500
+  smooth_sigma: 10
+  plain_frac_profile: 0.15
+  min_plain_pts: 5
+  export_csv: true
+  peak_alignment: median         # 峰顶对齐方式，与 Moruzzi 一致
+
+# ---------------------------------------------------------------------------
+# 行星常量
+# ---------------------------------------------------------------------------
+planet:
+  radius_km: 6051.8
+
+# ---------------------------------------------------------------------------
+# 弹性参数（Moruzzi Table 1 / Coulomb inp）
+# ---------------------------------------------------------------------------
+elastic:
+  youngs_modulus_GPa: 80
+  poisson_ratio: 0.25
+  grid_spacing_km: 0.1
+
+# ---------------------------------------------------------------------------
+# 断层 taper（blind thrust，Moruzzi Section 4）
+# ---------------------------------------------------------------------------
+taper:
+  along_strike_km: 10
+  down_dip_km: 5
+  n_nested_patches: 5
+
+# ---------------------------------------------------------------------------
+# Grid search 范围（Moruzzi Section 4）
+# ---------------------------------------------------------------------------
+fault_search:
+  z_km:
+    min: 10
+    max: 45
+    step: 5
+    values: [10, 15, 20, 25, 30, 35, 40, 45]
+  D_km:
+    min: 0.6
+    max: 3.0
+    step: 0.2
+    values: [0.6, 0.8, 1.0, 1.2, 1.4, 1.5, 1.6, 1.8, 2.0, 2.5, 3.0]
+  theta_deg:
+    min: 25
+    max: 35
+    step: 5
+    values: [25, 30, 35]
+
+# ---------------------------------------------------------------------------
+# Moruzzi (2023) 参考值 — Site 1 Table 2
+# ---------------------------------------------------------------------------
+reference_moruzzi:
+  preferred:
+    theta_deg: 25
+    D_km: 1.5
+    z_km: 15
+  rms_minimum:
+    theta_deg: 25
+    D_km: 1.2
+    z_km: 30
+  global_range:
+    D_km: [1.0, 2.0]
+    z_km: [10, 25]
+    theta_deg: [25, 30]
+  heat_flux_mW_m2: [16, 39]    # discussion only; not phase-1 deliverable
+
+# ---------------------------------------------------------------------------
+# 已有 kinematic 结果（2026-05-19 CSV，供对标）
+# ---------------------------------------------------------------------------
+baseline_results:
+  source_csv: Moruzzi_Site1.csv
+  source_dir: C:\venus\venus_agent\csvdata
+  run_timestamp: "20260522_114828"
+  baseline_mode: plain_gridmean
+  S_mean_km2: 19.32505
+  S_over_D_primary: 12.88337
+  max_relief_km: 0.7760976
+  fwhm_km: 22.016048
+  D_geom_km: 0.02949614
+  L0_km: 59.706565
+  baseline_west_m: -828.4789
+  baseline_east_m: -821.6963
+  per_profile_S_km2:
+    "-10km": 20.297712
+    "-5km": 19.808228
+    "0km": 18.804014
+    "5km": 19.704716
+    "10km": 18.389580
+
+# ---------------------------------------------------------------------------
+# D 变量定义（agent 必须区分，禁止混用）
+# ---------------------------------------------------------------------------
+displacement_definitions:
+  D_lit:
+    description: "Moruzzi Table 2 断层 slip（模型参数）"
+    value_km: 1.5
+    use_for_S_over_D: literature_benchmark_only
+  D_geom:
+    description: "Kinematic 脚本弧长减弦长（含长平原段）"
+    baseline_value_km: 0.0345
+    use_for_S_over_D: false
+  D_ridge:
+    description: "flexural_slip_restore 脊段弯滑缩短"
+    compute_via: flexural_slip_restore.m
+    params:
+      extent: ridge
+      ridge_frac: 0.05
+    use_for_S_over_D: candidate_independent_observable
+
+# ---------------------------------------------------------------------------
+# 验收阈值
+# ---------------------------------------------------------------------------
+acceptance:
+  S_mean_km2_range: [18, 25]
+  S_over_D_primary_range: [11, 17]
+  max_relief_km_range: [0.6, 1.0]
+  profile_S_relative_spread_max: 0.15
+  grid_rms_improvement_min: 0.30
+  identifiability_z_span_km:
+    good: 10
+    weak: 20
+
+# ---------------------------------------------------------------------------
+# 参考 Site 2/3（Phase 2 扩展，本阶段不建模 backthrust）
+# ---------------------------------------------------------------------------
+reference_sites:
+  site2:
+    lat: 37.5
+    lon: 152.6
+    fusion_mat: C:\venus\full_map\Vedma_Site2_Fusion.mat
+    D_primary_km: [0.5, 0.4]
+    z_primary_km: [10, 15]
+    dip_primary_deg: [30, 25]
+  site3:
+    lat: 41.4          # 文献值；Kinematic.m 内为 42/159，以文献为准
+    lon: 158.1
+    fusion_mat: C:\venus\full_map\Vedma_Site3_Fusion.mat
+    D_primary_km: [1.35, 0.9]
+    z_primary_km: [20, 20]
+    dip_primary_deg: [25, 25]

@@ -1,0 +1,18 @@
+parameter,value_extracted_noninteractive,value_baseline_interactive,acceptance_range,status
+S_mean_km2,19.97,19.33,"[18, 25]",PASS
+max_relief_km,0.685,0.776,"[0.6, 1.0]",PASS
+fwhm_km,22.02,22.02,N/A,—
+D_geom_km,0.050,0.029,N/A,—
+L0_km,59.71,59.71,N/A,—
+baseline_west_m,-828.48,-828.48,N/A,—
+baseline_east_m,-821.70,-821.70,N/A,—
+S_spread_pct,30.6,9.9,"< 15%",PASS (baseline)
+S_over_D_primary_km,13.32,12.88,"[11, 17]",PASS
+n_profiles,5,5,5,—
+peak_alignment,median,median,median,—
+baseline_mode,plain_gridmean,plain_gridmean,plain_gridmean,—
+S_-10km,22.80,20.30,—,—
+S_-5km,21.70,19.81,—,—
+S_0km,20.24,18.80,—,—
+S_+5km,18.43,19.70,—,—
+S_+10km,16.68,18.39,—,—

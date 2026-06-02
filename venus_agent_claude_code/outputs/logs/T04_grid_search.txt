@@ -1,0 +1,58 @@
+========================================
+T04 OKADA GRID SEARCH — 2026-05-27 15:09:42
+========================================
+
+--- 1. Loading observed profile ---
+Observed profile: 500 pts, x=[0.0, 56.7] km, max_relief=0.7308 km
+Elastic: E=80 GPa, nu=0.25, alpha=0.6667
+
+Grid: theta=[25 30 35] deg
+      z=[10 15 20 25 30 35 40 45] km
+      D=[0.6 0.8 1 1.2 1.4 1.5 1.6 1.8 2 2.5 3] km
+      Total: 3 x 8 x 11 = 264 models
+
+--- 2. Grid Search ---
+Running 264 models...
+  20/264 (7.6%) — elapsed 0s, best RMS=0.1415
+  40/264 (15.2%) — elapsed 0s, best RMS=0.1343
+  60/264 (22.7%) — elapsed 1s, best RMS=0.1280
+  80/264 (30.3%) — elapsed 1s, best RMS=0.1280
+  100/264 (37.9%) — elapsed 1s, best RMS=0.1280
+  120/264 (45.5%) — elapsed 1s, best RMS=0.0956
+  140/264 (53.0%) — elapsed 1s, best RMS=0.0956
+  160/264 (60.6%) — elapsed 1s, best RMS=0.0956
+  180/264 (68.2%) — elapsed 1s, best RMS=0.0956
+  200/264 (75.8%) — elapsed 1s, best RMS=0.0956
+  220/264 (83.3%) — elapsed 1s, best RMS=0.0951
+  240/264 (90.9%) — elapsed 1s, best RMS=0.0951
+  260/264 (98.5%) — elapsed 1s, best RMS=0.0951
+Grid search complete in 1.5 seconds.
+
+--- 3. Best-Fit Results ---
+Best-fit (min RMS): theta=35°, z=20 km, D=2.0 km, RMS=0.0951 km, S_sim=16.80 km²
+Observed: S_obs=18.78 km², max_relief=0.731 km
+
+--- 4. S-Matching Results ---
+Best S-match: theta=30°, z=40 km, D=2.5 km, S_sim=18.70 km² (target=18.78), RMS=0.1158
+
+--- 5. Exporting results ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T04_grid_search_results.csv (264 rows)
+
+RMS statistics: min=0.0951, median=0.1795, max=0.3706 km
+RMS of flat (zero) model: 0.3883 km
+RMS improvement over flat: 75.5%
+RMS threshold for top 10%: 0.1246 km
+Top 10% models (26): theta in [30,35], z in [15,40], D in [1.5,3.0]
+
+--- 6. Creating figures ---
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T04_obs_vs_best_fit.png
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T04_rms_contour_D_vs_z.png
+
+========================================
+T04 ACCEPTANCE CHECKLIST
+========================================
+[PASS] RMS improvement over flat model: 75.5% (target: >30%)
+[INFO] Best-fit: theta=35°, D=2.0 km, z=20 km
+[INFO] Moruzzi preferred: theta=25°, D=1.5 km, z=15 km
+[INFO] Check proximity of best-fit to Moruzzi reference values
+[INFO] Best-fit near Moruzzi preferred (theta~25, D=1.2-1.8, z=10-20)

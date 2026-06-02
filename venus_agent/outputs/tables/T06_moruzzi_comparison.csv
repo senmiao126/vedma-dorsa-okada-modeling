@@ -1,0 +1,13 @@
+parameter,unit,moruzzi_reference,this_study_obs,this_study_best_rms,this_study_best_morph,this_study_nearest_good,same_order_of_magnitude,notes
+max_relief,km,0.67-0.81 (observed relief),0.776,0.606,0.688,0.753 (theta=25 z=30 D=1.2),YES,Obs and morph-best within Moruzzi observed range
+fwhm,km,~20,22.0,,,,YES,Moruzzi ridge width ~20 km
+S_excess,km2,,19.33,14.17,14.47,16.80,,Not reported in Moruzzi Table 2; obs used for forward fit
+S_over_D_lit,km,S/D vs z=15 -> ~15 implied,12.88,17.72,14.47,14.00,YES (S/D-z),|12.88-15|/15=14.1% < 20%; couples with z at Moruzzi magnitude
+theta,deg,25 (preferred),,35,30,25,PARTIAL,Nearest good matches; RMS-best differs
+D_km,km,1.5 (preferred); range 1.0-2.0,,0.8,1.0,1.2,YES,Good solutions cluster 0.6-1.2 km
+z_km,km,15 (preferred); range 10-25,,45,40,30,PARTIAL,Depth weakly identifiable (span 20 km in top 10% RMS)
+rms_profile,km,,,0.142,0.164,0.163,,Forward fit acceptable; 63.5% better than median model
+D_geom,km,,0.0295,,,,N/A,Not fault slip — do not use in S/D
+D_ridge,km,,0.0166,,,,N/A,Arc-length artifact; not fault slip
+profile_length_L0,km,~55-64,59.7,,,,YES,Consistent with Moruzzi cross-section scale
+baseline_mode,,,,plain_gridmean,,,,Two-plain polygon mean reference

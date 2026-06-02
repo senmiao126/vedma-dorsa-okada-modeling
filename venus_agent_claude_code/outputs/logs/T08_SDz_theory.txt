@@ -1,0 +1,143 @@
+========================================
+T08 S-D-z THEORETICAL ANALYSIS — 2026-05-28 10:35:12
+========================================
+
+--- 1. Loading observed profile ---
+Observed: 500 pts, x=[0.0, 56.7] km, S_obs=18.78 km², max_relief=0.7308 km
+Elastic: E=80 GPa, nu=0.25, alpha=0.6667
+
+Grid: theta=[10:2:50] deg (21 vals)
+      z_center=[8:1:50] km (43 vals)
+      D=1.0 km (fixed, S/D is D-independent)
+      Total: 903 models
+Fault geometry: L_half=100 km, V_ext=15 km (single rectangular)
+Computation: 801 pts, Y=[-200, 200] km, dY=0.50 km
+Profile in Okada Y: [-28.4, 28.4] km (centered on fault trace)
+
+--- 2. Dense (theta, z) sweep (D=1 km fixed) ---
+Running 903 Okada models...
+  theta=10° done (1/21, 1s)
+  theta=12° done (2/21, 1s)
+  theta=14° done (3/21, 1s)
+  theta=16° done (4/21, 2s)
+  theta=18° done (5/21, 2s)
+  theta=20° done (6/21, 2s)
+  theta=22° done (7/21, 2s)
+  theta=24° done (8/21, 3s)
+  theta=26° done (9/21, 3s)
+  theta=28° done (10/21, 3s)
+  theta=30° done (11/21, 4s)
+  theta=32° done (12/21, 4s)
+  theta=34° done (13/21, 4s)
+  theta=36° done (14/21, 4s)
+  theta=38° done (15/21, 5s)
+  theta=40° done (16/21, 5s)
+  theta=42° done (17/21, 5s)
+  theta=44° done (18/21, 5s)
+  theta=46° done (19/21, 6s)
+  theta=48° done (20/21, 6s)
+  theta=50° done (21/21, 6s)
+Sweep complete in 6.2 seconds (0.1 min).
+
+--- 3. Depth definitions ---
+V_ext = 15 km
+z_center range: [8, 50] km
+z_top    range: [0.5, 42] km
+z_bottom range: [15.5, 58] km
+
+--- 4. Epard-Groshong (1993) comparison ---
+Classical kinematic prediction: S/D = z (area conservation)
+
+Using z_top:
+  R_EG range: [0.163, 24.204], median=0.538, mean=1.257
+  Best R_EG ≈ 1: R_EG=1.006 at some (θ,z) pair
+
+Using z_center:
+  R_EG range: [0.139, 1.513], median=0.393, mean=0.458
+  Best R_EG ≈ 1: R_EG=0.993 at some (θ,z) pair
+
+Using z_bottom:
+  R_EG range: [0.121, 0.781], median=0.304, mean=0.331
+  Best R_EG ≈ 1: R_EG=0.781 at some (θ,z) pair
+
+
+--- 5. S/D(z, theta) empirical fitting ---
+Valid points for fitting: 903 / 903
+Power-law: S/D = 5.7036 * z^0.0170 * theta^0.1629, R²=0.0341
+Linear:    S/D = 8.6179 + 0.0035*z + 0.0737*theta, R²=0.0518
+z-only:    S/D = 9.7714 * z^0.0170, R²=-0.0232
+
+Best model by R²: Linear (z + theta)
+
+--- 6. Taper vs single-fault S/D comparison ---
+Single-fault: 264 models
+Single-fault S/D range: [6.80, 9.77] km, median=8.23
+Taper v1 (2D): 440 models, S/D range [4.83, 9.23] km, median=6.87
+Taper v2 (3D): 440 models, S/D range [1.50, 6.56] km, median=3.96
+
+--- 7. z constraint from observed S/D ---
+Observed: S_obs=18.78 km², D_lit=1.5 km, S/D_obs=12.52 km
+
+Best-matching z for S/D_obs=12.52 km:
+theta | z_center | z_bottom | z_top   | S/D_match | S/D diff
+------|----------|----------|---------|-----------|----------
+  10° |    8.8   |   16.3   |   1.3   |   12.52   | +0.00%
+  12° |   10.3   |   17.8   |   2.8   |   12.52   | +0.00%
+  14° |   12.0   |   19.5   |   4.5   |   12.52   | +0.00%
+  16° |   13.9   |   21.4   |   6.4   |   12.52   | +0.00%
+  18° |   16.3   |   23.8   |   8.8   |   12.52   | +0.00%
+  20° |   19.7   |   27.2   |  12.2   |   12.52   | +0.00%
+  22° |   25.3   |   32.8   |  17.8   |   12.52   | +0.00%
+  24° |   42.4   |   49.9   |  34.9   |   12.52   | +0.00%
+  26° | S/D too HIGH (max=11.7 < 12.5 obs)
+  28° | S/D too HIGH (max=11.0 < 12.5 obs)
+  30° | S/D too HIGH (max=10.4 < 12.5 obs)
+  32° | S/D too HIGH (max=9.9 < 12.5 obs)
+  34° | S/D too HIGH (max=9.4 < 12.5 obs)
+  36° | S/D too HIGH (max=9.0 < 12.5 obs)
+  38° | S/D too HIGH (max=8.6 < 12.5 obs)
+  40° | S/D too HIGH (max=8.2 < 12.5 obs)
+  42° | S/D too HIGH (max=7.9 < 12.5 obs)
+  44° | S/D too HIGH (max=7.6 < 12.5 obs)
+  46° | S/D too HIGH (max=7.4 < 12.5 obs)
+  48° | S/D too HIGH (max=7.2 < 12.5 obs)
+  50° | S/D too HIGH (max=6.9 < 12.5 obs)
+
+z_bottom range matching S/D_obs: [16, 50] km
+z_center range matching S/D_obs: [9, 42] km
+
+--- 8. Exporting T08_SDz_grid.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T08_SDz_grid.csv (903 rows)
+
+--- 9. Exporting T08_fit_params.csv ---
+Saved: C:\venus\venus_agent_claude_code\outputs\tables\T08_fit_params.csv (16 rows)
+
+--- 10. Creating figures ---
+Figure 1: S/D vs z for each theta...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_SD_vs_z_center.png
+Figure 2: Epard-Groshong ratio R_EG vs z_bottom...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_EG_ratio_vs_z_bottom.png
+Figure 3: R_EG contour in theta-z space...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_EG_contour.png
+Figure 4: z constraint from S/D...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_z_constraint_from_SD.png
+Figure 5: S/D comprehensive — single-fault sweep + taper data...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_SD_comprehensive.png
+Figure 6: S/D contour + observed...
+Saved: C:\venus\venus_agent_claude_code\outputs\figures\T08_SD_contour.png
+
+========================================
+T08 ACCEPTANCE CHECKLIST
+========================================
+[PASS] Dense (theta, z) sweep: 903 models computed
+{输入参数的数目不足。
+
+出错 T08_SDz_theory>iif_str (第 604 行)
+    if cond, s = t; else, s = f; end
+
+出错 T08_SDz_theory (第 571 行)
+        iif_str(overlap_max_pct < 5, 'PASS'), overlap_max_pct);
+
+出错 run (第 91 行)
+evalin('caller', strcat(script, ';'));
+} 

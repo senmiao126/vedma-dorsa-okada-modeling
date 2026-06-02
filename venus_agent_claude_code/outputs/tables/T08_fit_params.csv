@@ -1,0 +1,17 @@
+parameter,value,description
+A_pow,5.70359,Power-law: S/D=A*z^alpha*theta^beta
+alpha_pow,0.01700266,Power-law z exponent
+beta_pow,0.1629488,Power-law theta exponent
+R2_pow,0.03406714,Power-law R-squared
+A_zonly,9.771405,z-only power-law: S/D=A*z^alpha
+alpha_zonly,0.01700266,z-only z exponent
+R2_zonly,-0.02322924,z-only R-squared
+a_lin,8.617902,Linear: S/D=a+b*z+c*theta
+b_lin,0.003511969,Linear z coefficient
+c_lin,0.07369626,Linear theta coefficient
+R2_lin,0.05182064,Linear R-squared
+V_ext_km,15,Fixed vertical fault extent
+D_fixed_km,1,Fixed slip used in sweep
+S_obs_km2,18.77886,Observed excess area
+SD_obs_km,12.51924,Observed S/D
+n_models,903,Total models in sweep

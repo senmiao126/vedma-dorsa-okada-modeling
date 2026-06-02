@@ -1,0 +1,39 @@
+Vedma Dorsa Site 1 - Best-fit Elliptical Taper Model
+theta=23.5 deg, z_top=13.5 km, z_bottom=28.5 km, D_max=1.784 km
+#reg1=  0  #reg2=  0   #fixed=  1  sym=  1
+ PR1=       0.250      PR2=       0.250    DEPTH=       13.5
+  E1=   8.000000E+05   E2=   8.000000E+05
+XSYM=       .000     YSYM=       .000
+FRIC=          0.400
+S1DR=         89.900 S1DP=          0.000 S1IN=        100.000 S1GD=          0.000
+S2DR=         89.900 S2DP=         90.000 S2IN=         20.000 S2GD=          0.000
+S3DR=        179.900 S3DP=          0.000 S3IN=          0.000 S3GD=          0.000
+
+  #   X-start    Y-start     X-fin      Y-fin   Kode  rt.lat    reverse   dip angle     top      bot
+xxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx xxxxxxxxxx
+  1       -13.80    -100.00     -13.80     100.00 100     0.0000       1.0704         23.50         13.50        16.50    patch-1
+  1        -6.90    -100.00      -6.90     100.00 100     0.0000       1.6351         23.50         16.50        19.50    patch-2
+  1         0.00    -100.00       0.00     100.00 100     0.0000       1.7840         23.50         19.50        22.50    patch-3
+  1         6.90    -100.00       6.90     100.00 100     0.0000       1.6351         23.50         22.50        25.50    patch-4
+  1        13.80    -100.00      13.80     100.00 100     0.0000       1.0704         23.50         25.50        28.50    patch-5
+
+    Grid Parameters
+  1  ----------------------------  Start-x =    -100.0000000
+  2  ----------------------------  Start-y =    -150.0000000
+  3  --------------------------   Finish-x =     100.0100021
+  4  --------------------------   Finish-y =     150.0100021
+  5  ------------------------  x-increment =        2.0000000
+  6  ------------------------  y-increment =        2.0000000
+     Size Parameters
+  1  --------------------------  Plot size =        1.0000000
+  2  --------------  Shade/Color increment =        0.0500000
+  3  ------  Exaggeration for disp.& dist. =    10000.0000000
+
+     Cross section default
+  1  ----------------------------  Start-x =      -50.0000000
+  2  ----------------------------  Start-y =        0.0000000
+  3  --------------------------   Finish-x =       50.0000000
+  4  --------------------------   Finish-y =        0.0000000
+  5  ------------------  Distant-increment =        1.0000000
+  6  ----------------------------  Z-depth =      -40.0000000
+  7  ------------------------  Z-increment =        1.0000000
